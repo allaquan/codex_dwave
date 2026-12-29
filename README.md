@@ -27,8 +27,8 @@ controls fixed. Use `grid4d.py` for the new four-control search.
 Use Python **3.11** and Git. No Conda is needed.
 
 ```bash
-git clone REPOSITORY_URL
-cd cluster_scattering
+git clone https://github.com/allaquan/codex_dwave.git
+cd codex_dwave
 python3.11 -m venv .venv
 .venv/bin/python -m pip install --upgrade pip
 .venv/bin/python -m pip install -r requirements.txt
